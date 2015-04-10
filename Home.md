@@ -1,7 +1,7 @@
 Yii 2 advanced grid
 -------------------
 
-- It is the part of [HiPanel](https://hipanel.com) project.
+- It is developped as the part of [HiPanel](https://hipanel.com) project.
 - Helps you stay DRY.
 
 ### Installation
